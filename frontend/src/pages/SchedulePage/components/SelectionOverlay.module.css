@@ -1,0 +1,30 @@
+/* Selection Overlay Styles */
+
+.selectionOverlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(59, 130, 246, 0.25);
+  border: 2px solid rgb(59, 130, 246);
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.selectedCell {
+  position: absolute;
+  inset: 2px;
+  background-color: rgba(59, 130, 246, 0.25);
+  border: 2px dashed rgb(59, 130, 246);
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.selectable {
+  cursor: crosshair;
+}
+
+.selecting {
+  user-select: none;
+}

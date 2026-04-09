@@ -1,0 +1,11 @@
+/* Day View - View-specific styles only */
+/* Base grid layout is in ScheduleGrid.module.css */
+
+.shiftsLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4px 0;
+}

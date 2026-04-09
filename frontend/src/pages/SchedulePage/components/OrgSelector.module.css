@@ -1,0 +1,15 @@
+/* Org Selector - Organization dropdown */
+
+.selector {
+  padding: 10px 16px;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border-light, #E5E7EB);
+  border-radius: var(--radius-md);
+}
+
+.label {
+  font-family: var(--font-family-primary);
+  font-weight: 600;
+  font-size: var(--font-size-lg);
+  color: var(--color-text-primary);
+}

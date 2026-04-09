@@ -1,0 +1,135 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.error {
+  padding: 12px;
+  background-color: #FEE2E2;
+  border: 1px solid #FECACA;
+  border-radius: 6px;
+  color: #DC2626;
+  font-size: 14px;
+}
+
+.loading,
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.roleSelector {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #374151;
+}
+
+.roleList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roleButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.roleButton:hover {
+  border-color: #6366F1;
+  background-color: #F5F3FF;
+}
+
+.roleButtonActive {
+  border-color: #6366F1;
+  background-color: #EEF2FF;
+}
+
+.roleName {
+  font-size: 14px;
+  color: #374151;
+}
+
+.overrideBadge {
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #059669;
+  background-color: #D1FAE5;
+  border-radius: 4px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input {
+  padding: 10px 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #374151;
+  background-color: #FFFFFF;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #6366F1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+.input::placeholder {
+  color: #9CA3AF;
+}
+
+.hint {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.clearSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.clearHint {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}

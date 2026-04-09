@@ -1,0 +1,14 @@
+/* Role Badge - Pastel colored chips */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}

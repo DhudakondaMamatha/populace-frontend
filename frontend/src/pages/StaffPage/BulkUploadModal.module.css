@@ -1,0 +1,259 @@
+.content {
+  padding: 16px 0;
+  min-height: 300px;
+}
+
+.description {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 20px;
+}
+
+.downloadButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #374151;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.15s ease;
+}
+
+.downloadButton:hover {
+  background: #e5e7eb;
+}
+
+.dropZone {
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  background: #fafbfc;
+}
+
+.dropZone:hover {
+  border-color: #6366f1;
+  background: #f5f5ff;
+}
+
+.dropZone.dragging {
+  border-color: #6366f1;
+  background: #eef2ff;
+}
+
+.dropZone.hasFile {
+  border-style: solid;
+  border-color: #6366f1;
+  background: #f5f5ff;
+}
+
+.fileInput {
+  display: none;
+}
+
+.dropText {
+  font-size: 0.875rem;
+  color: #374151;
+  margin: 12px 0 4px;
+}
+
+.dropSubtext {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 0 0 12px;
+}
+
+.fileLimitText {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.selectedFile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #4f46e5;
+}
+
+.fileName {
+  font-weight: 500;
+}
+
+.fileSize {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Loading State */
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #6366f1;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loadingSubtext {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  margin-top: 4px;
+}
+
+/* Success State */
+.successState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.successState h3 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  color: #111827;
+}
+
+.successMessage {
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Error State */
+.errorState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.errorIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fef2f2;
+  color: #dc2626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.errorState h3 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  color: #111827;
+}
+
+.errorMessage {
+  color: #dc2626;
+  margin: 0;
+  font-weight: 500;
+}
+
+.errorSubtext {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin: 4px 0 20px;
+}
+
+.errorTableWrapper {
+  width: 100%;
+  max-height: 300px;
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.errorTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+  text-align: left;
+}
+
+.errorTable th {
+  background: #f9fafb;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+}
+
+.errorTable td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #4b5563;
+}
+
+.errorTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.valueCell {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #9ca3af;
+}
+
+.moreErrors {
+  padding: 8px 12px;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 0.75rem;
+  margin: 0;
+  border-top: 1px solid #e5e7eb;
+}

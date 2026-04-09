@@ -1,0 +1,208 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.closeIcon {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.closeIcon:hover {
+  color: #333;
+}
+
+.content {
+  padding: 24px 20px;
+}
+
+.warningIcon {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.warningText {
+  text-align: center;
+  color: #f57c00;
+  font-size: 1rem;
+  margin: 0 0 12px;
+}
+
+.infoText {
+  text-align: center;
+  color: #666;
+  font-size: 0.875rem;
+  margin: 0 0 12px;
+}
+
+.preserveNote {
+  text-align: center;
+  color: #2e7d32;
+  font-size: 0.875rem;
+  background: #e8f5e9;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.confirmText {
+  text-align: center;
+  color: #1a1a2e;
+  font-weight: 500;
+  margin: 16px 0 0;
+}
+
+.dateRange {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.dateLabel {
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.dateValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.resultSection {
+  text-align: center;
+}
+
+.successMessage {
+  color: #2e7d32;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.resultList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.resultList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.resultList li:last-child {
+  border-bottom: none;
+}
+
+.resultLabel {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.resultValue {
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.footer {
+  padding: 16px 20px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.primaryButton {
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primaryButton:hover:not(:disabled) {
+  background: #2a2a4e;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondaryButton {
+  padding: 10px 20px;
+  background: #f5f5f5;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background: #e0e0e0;
+}
+
+.warningButton {
+  padding: 10px 20px;
+  background: #f57c00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.warningButton:hover:not(:disabled) {
+  background: #ef6c00;
+}
+
+.warningButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

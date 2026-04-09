@@ -1,0 +1,139 @@
+/* Users Page - Light theme */
+
+.page {
+  max-width: 1200px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-family: var(--font-family-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin: 4px 0 0 0;
+}
+
+.tableWrapper {
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid #E5E7EB;
+  box-shadow: var(--shadow-card);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.table th {
+  background: #FAFBFC;
+  font-family: var(--font-family-primary);
+  font-weight: 600;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.table tbody tr:hover {
+  background: #FAFBFC;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.userName {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.userEmail {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.active {
+  color: #16A34A;
+  font-weight: 500;
+}
+
+.inactive {
+  color: #DC2626;
+  font-weight: 500;
+}
+
+.lastLogin {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.actionsHeader {
+  width: 100px;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.actionButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.actionButton:hover {
+  background: #F3F4F6;
+  color: var(--color-text-primary);
+  border-color: #D1D5DB;
+}
+
+.currentUser {
+  background: #F0F7FF;
+}
+
+.selfBadge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 6px;
+  background: #DBEAFE;
+  color: #1E40AF;
+  border-radius: 4px;
+  font-size: 0.625rem;
+  font-weight: 500;
+}

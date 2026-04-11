@@ -1,0 +1,137 @@
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table th {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  background: #f9f9f9;
+}
+
+.table td {
+  font-size: 0.875rem;
+}
+
+.table tbody tr:hover {
+  background: #f5f5f5;
+}
+
+.centered {
+  text-align: center;
+}
+
+.actionsHeader {
+  text-align: right;
+}
+
+.actionsCell {
+  text-align: right;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.assignButton,
+.viewButton,
+.reallocateButton {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.assignButton {
+  background: #1a1a2e;
+  color: white;
+}
+
+.assignButton:hover:not(:disabled) {
+  background: #2a2a4e;
+}
+
+.viewButton {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.viewButton:hover:not(:disabled) {
+  background: #bbdefb;
+}
+
+.reallocateButton {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.reallocateButton:hover:not(:disabled) {
+  background: #ffe0b2;
+}
+
+.assignButton:disabled,
+.viewButton:disabled,
+.reallocateButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.statusFilled {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.statusPartial {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.statusOpen {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.statusCancelled {
+  background: #f5f5f5;
+  color: #9e9e9e;
+}
+
+.cancelledRow {
+  opacity: 0.6;
+}
+
+.emptyState {
+  padding: 48px 24px;
+  text-align: center;
+  color: #666;
+  background: #f9f9f9;
+  border-radius: 4px;
+}

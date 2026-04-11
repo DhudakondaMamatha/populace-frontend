@@ -1,0 +1,267 @@
+/**
+ * Shared Schedule Grid System
+ * All schedule views must use these base classes for consistent layout
+ */
+
+/* ========================================
+   Container - Wraps entire schedule view
+   ======================================== */
+
+.scheduleContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border-light, #E5E7EB);
+  border-radius: var(--radius-md, 8px);
+  overflow: hidden;
+}
+
+.scheduleScrollWrapper {
+  overflow-x: auto;
+  overflow-y: visible;
+  width: 100%;
+}
+
+/* ========================================
+   Header Row - Day names / Timeline labels
+   ======================================== */
+
+.scheduleHeader {
+  display: grid;
+  background-color: var(--color-bg-secondary, #F9FAFB);
+  border-bottom: 1px solid var(--color-border-light, #E5E7EB);
+  min-height: var(--schedule-header-height, 48px);
+  width: 100%;
+  min-width: fit-content;
+}
+
+/* Week view: staff + 7 days + analysis */
+.scheduleHeader.weekLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    repeat(7, minmax(var(--schedule-day-column-min-width, 140px), 1fr))
+    110px;
+}
+
+/* Day view: staff + timeline */
+.scheduleHeader.dayLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    1fr;
+}
+
+/* Month view: staff placeholder + 7 days */
+.scheduleHeader.monthLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    repeat(7, minmax(var(--schedule-day-column-min-width, 140px), 1fr));
+}
+
+/* Month view without staff column */
+.scheduleHeader.monthCompactLayout {
+  grid-template-columns: repeat(7, 1fr);
+}
+
+/* ========================================
+   Body - Contains all staff rows
+   ======================================== */
+
+.scheduleBody {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: fit-content;
+}
+
+/* ========================================
+   Row - Single staff row
+   ======================================== */
+
+.scheduleRow {
+  display: grid;
+  border-bottom: 1px solid var(--color-border-light, #E5E7EB);
+  min-height: var(--schedule-row-min-height, 80px);
+  background-color: var(--color-bg-surface);
+  width: 100%;
+  min-width: fit-content;
+}
+
+.scheduleRow:last-child {
+  border-bottom: none;
+}
+
+.scheduleRow:hover {
+  background-color: var(--color-bg-hover, #FAFBFC);
+}
+
+/* Week view row: staff + 7 days + analysis */
+.scheduleRow.weekLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    repeat(7, minmax(var(--schedule-day-column-min-width, 140px), 1fr))
+    110px;
+}
+
+/* Day view row: staff + timeline */
+.scheduleRow.dayLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    1fr;
+}
+
+/* Month view row (week row) */
+.scheduleRow.monthLayout {
+  grid-template-columns:
+    var(--schedule-staff-column-width, 240px)
+    repeat(7, minmax(var(--schedule-day-column-min-width, 140px), 1fr));
+}
+
+/* Month view without staff column */
+.scheduleRow.monthCompactLayout {
+  grid-template-columns: repeat(7, 1fr);
+}
+
+/* ========================================
+   Staff Column - Employee info
+   ======================================== */
+
+.staffColumn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 16px;
+  background-color: var(--color-bg-secondary, #F8FAFC);
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  min-width: 0; /* Allow text truncation */
+}
+
+.staffColumnHeader {
+  background-color: var(--color-bg-secondary, #F8FAFC);
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+}
+
+/* Empty staff column placeholder for alignment */
+.staffColumnPlaceholder {
+  background-color: var(--color-bg-secondary, #F8FAFC);
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+}
+
+/* ========================================
+   Date Column - Single day cell
+   ======================================== */
+
+.dateColumn {
+  padding: 4px;
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Remove right border from Sunday column (7th date column, before analysis) */
+.dateColumn:nth-child(8) {
+  border-right: none;
+}
+
+.dateColumnHeader {
+  padding: 10px 8px;
+  text-align: center;
+  font-family: var(--font-family-primary);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+}
+
+/* Remove right border from Sunday header (8th child: staff + 7 days) */
+.dateColumnHeader:nth-child(8) {
+  border-right: none;
+}
+
+/* ========================================
+   Timeline Area - For day view
+   ======================================== */
+
+.timelineArea {
+  position: relative;
+  min-height: 100%;
+}
+
+.timelineHeader {
+  display: flex;
+  border-bottom: 1px solid var(--color-border-light, #E5E7EB);
+  background-color: var(--color-bg-secondary, #FAFBFC);
+}
+
+.timelineLabel {
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  text-align: center;
+  padding: 10px 0;
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  flex-shrink: 0;
+}
+
+.timelineLabel:last-child {
+  border-right: none;
+}
+
+.timelineContent {
+  position: relative;
+  min-height: var(--schedule-row-min-height, 80px);
+  height: 100%;
+}
+
+.timelineGridLines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.timelineGridLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: var(--color-border-light, #E5E7EB);
+}
+
+/* ========================================
+   Analysis Column - Week view only
+   ======================================== */
+
+.analysisColumn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--color-border-light, #E5E7EB);
+  background-color: var(--color-bg-secondary, #FAFBFC);
+  padding: 8px;
+}
+
+.analysisColumnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg-tertiary, #F3F4F6);
+  border-left: 1px solid var(--color-border-light, #E5E7EB);
+  padding: 10px 8px;
+}
+
+.analysisLabel {
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  text-align: center;
+  padding: 6px 10px;
+  background-color: var(--color-bg-surface);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-light, #E5E7EB);
+}

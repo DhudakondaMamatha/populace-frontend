@@ -1,0 +1,109 @@
+/**
+ * Setup Progress Stepper - Enterprise Style
+ * Horizontal numbered steps with connectors
+ */
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-3, 12px);
+  padding: var(--spacing-2, 8px) 0;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2, 8px);
+}
+
+/* Step number indicator */
+.stepIndicator {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-surface, #ffffff);
+  border: 2px solid var(--color-border-medium, #c9c7c5);
+  color: var(--color-text-muted, #706e6b);
+  font-weight: var(--font-weight-semibold, 600);
+  font-size: var(--font-size-xs, 12px);
+  flex-shrink: 0;
+  transition: all var(--transition-fast, 150ms);
+}
+
+.stepIndicator.active {
+  background: var(--color-primary, #0176d3);
+  border-color: var(--color-primary, #0176d3);
+  color: var(--color-text-inverse, #ffffff);
+}
+
+.stepIndicator.completed {
+  background: var(--color-status-success-text, #2e844a);
+  border-color: var(--color-status-success-text, #2e844a);
+  color: var(--color-text-inverse, #ffffff);
+}
+
+/* Step name label */
+.stepName {
+  font-size: var(--font-size-xs, 12px);
+  font-weight: var(--font-weight-medium, 500);
+  color: var(--color-text-muted, #706e6b);
+  white-space: nowrap;
+  transition: color var(--transition-fast, 150ms);
+}
+
+.stepNameActive {
+  color: var(--color-primary, #0176d3);
+  font-weight: var(--font-weight-semibold, 600);
+}
+
+.stepNameCompleted {
+  color: var(--color-text-secondary, #444444);
+}
+
+/* Connector line between steps */
+.connector {
+  width: 48px;
+  height: 2px;
+  background: var(--color-border-medium, #c9c7c5);
+  margin: 0 var(--spacing-2, 8px);
+  flex-shrink: 0;
+  transition: background var(--transition-fast, 150ms);
+}
+
+.completedConnector {
+  background: var(--color-status-success-text, #2e844a);
+}
+
+/* Setup complete message */
+.completeMessage {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1, 4px);
+  font-size: var(--font-size-xs, 12px);
+  font-weight: var(--font-weight-semibold, 600);
+  color: var(--color-status-success-text, #2e844a);
+  padding: var(--spacing-1, 4px) var(--spacing-2, 8px);
+  background: var(--color-status-success-bg, #e3f3e8);
+  border-radius: var(--radius-sm, 4px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .stepName {
+    display: none;
+  }
+
+  .connector {
+    width: 24px;
+  }
+}

@@ -1,0 +1,51 @@
+/* Confirm Dialog - Light theme */
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px 0 16px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.icon.warning {
+  background-color: #FEF3C7;
+  color: #D97706;
+}
+
+.icon.danger {
+  background-color: #FEE2E2;
+  color: #DC2626;
+}
+
+.icon.info {
+  background-color: #DBEAFE;
+  color: #2563EB;
+}
+
+.message {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+  margin-top: 8px;
+}

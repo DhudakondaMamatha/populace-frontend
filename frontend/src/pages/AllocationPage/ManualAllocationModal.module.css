@@ -1,0 +1,399 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 700px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.closeIcon {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.closeIcon:hover {
+  color: #333;
+}
+
+.content {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 12px;
+}
+
+.shiftSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  background: #f9f9f9;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.summaryItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.staffList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.staffItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.staffItem:hover {
+  background: #f0f0f0;
+}
+
+.staffItem.selected {
+  background: #e3f2fd;
+  border: 2px solid #1565c0;
+}
+
+.staffItem.hasWarnings {
+  background: #fff8e1;
+}
+
+.staffItem.hasWarnings:hover {
+  background: #fff3c4;
+}
+
+.allocatedStaffItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.ineligibleItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #fafafa;
+  border-radius: 6px;
+  opacity: 0.7;
+}
+
+.staffInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.staffName {
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.staffScore {
+  font-size: 0.75rem;
+  color: #666;
+  background: #e0e0e0;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.typeBadge {
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.typeAuto {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.typeManual {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+.removeButton {
+  padding: 4px 10px;
+  background: #ffebee;
+  color: #c62828;
+  border: 1px solid #ef9a9a;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.removeButton:hover:not(:disabled) {
+  background: #ffcdd2;
+}
+
+.removeButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.warnings {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.warningBadge {
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.ineligibleReason {
+  font-size: 0.75rem;
+  color: #c62828;
+  background: #ffebee;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.overrideForm {
+  background: #fff8e1;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #ffe082;
+}
+
+.overrideWarning {
+  margin: 0 0 12px;
+  color: #1a1a2e;
+}
+
+.violationList {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.violationItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ffe082;
+}
+
+.violationItem:last-child {
+  border-bottom: none;
+}
+
+.violationCode {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #ffcc80;
+  color: #e65100;
+}
+
+.violationMessage {
+  font-size: 0.875rem;
+  color: #1a1a2e;
+}
+
+.violationValues {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.reasonField {
+  margin-bottom: 16px;
+}
+
+.reasonField label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.required {
+  color: #c62828;
+}
+
+.reasonInput {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.reasonInput:focus {
+  outline: none;
+  border-color: #1a1a2e;
+}
+
+.overrideActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cancelButton {
+  padding: 10px 20px;
+  background: white;
+  color: #666;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cancelButton:hover {
+  background: #f5f5f5;
+}
+
+.confirmButton {
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.confirmButton:hover:not(:disabled) {
+  background: #2a2a4e;
+}
+
+.confirmButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.closeButton {
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.loading {
+  padding: 48px;
+  text-align: center;
+  color: #666;
+}
+
+.error {
+  padding: 24px;
+  text-align: center;
+  color: #c62828;
+}
+
+.emptyMessage {
+  color: #999;
+  font-size: 0.875rem;
+  padding: 24px;
+  text-align: center;
+  background: #f9f9f9;
+  border-radius: 4px;
+  margin: 0;
+}

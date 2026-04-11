@@ -1,0 +1,189 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.card {
+  background: white;
+  padding: 48px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 440px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a1a2e;
+  margin: 0;
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+  text-align: center;
+  margin: 8px 0 32px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #4a9fff;
+}
+
+.button {
+  padding: 14px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.button:hover:not(:disabled) {
+  background: #2a2a4e;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #fef2f2;
+  color: #dc2626;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.success {
+  background: #f0fdf4;
+  color: #16a34a;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.stepIndicator {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.stepDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.stepDot.active {
+  background: #1a1a2e;
+}
+
+.link {
+  color: #4a9fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 24px;
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.resendLink {
+  background: none;
+  border: none;
+  color: #4a9fff;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+  margin-top: 8px;
+}
+
+.resendLink:hover {
+  text-decoration: underline;
+}
+
+.resendLink:disabled {
+  color: #999;
+  cursor: not-allowed;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row .field {
+  flex: 1;
+  min-width: 0;
+}
+
+.row .field input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.successCard {
+  text-align: center;
+}
+
+.successIcon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.successTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 8px;
+}
+
+.successMessage {
+  color: #666;
+  margin-bottom: 24px;
+}

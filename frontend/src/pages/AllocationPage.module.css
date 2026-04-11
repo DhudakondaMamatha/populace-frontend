@@ -1,0 +1,354 @@
+.page {
+  max-width: 1200px;
+}
+
+/* Warning Banner */
+.warningBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3, 12px);
+  padding: var(--spacing-3, 12px) var(--spacing-4, 16px);
+  background-color: var(--color-status-warning-bg, #fff8e6);
+  border: 1px solid var(--color-status-warning-border, #f9a825);
+  border-radius: var(--radius-md, 4px);
+  margin-bottom: var(--spacing-4, 16px);
+  color: var(--color-status-warning-text, #8c6900);
+}
+
+.warningBanner svg {
+  flex-shrink: 0;
+}
+
+.warningContent {
+  flex: 1;
+}
+
+.warningContent strong {
+  display: block;
+  font-size: var(--font-size-sm, 14px);
+  margin-bottom: 2px;
+}
+
+.warningContent p {
+  margin: 0;
+  font-size: var(--font-size-xs, 12px);
+  opacity: 0.85;
+}
+
+.warningAction {
+  padding: var(--spacing-1, 4px) var(--spacing-3, 12px);
+  background-color: var(--color-status-warning-text, #8c6900);
+  color: white;
+  border-radius: var(--radius-sm, 4px);
+  font-size: var(--font-size-xs, 12px);
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.warningAction:hover {
+  opacity: 0.9;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.runButton {
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.runButton:hover:not(:disabled) {
+  background: #2a2a4e;
+}
+
+.runButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.reallocateButton {
+  padding: 10px 20px;
+  background: #d84315;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.reallocateButton:hover:not(:disabled) {
+  background: #bf360c;
+}
+
+.reallocateButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Re-allocate All confirmation modal */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.confirmModal {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 440px;
+  width: 100%;
+}
+
+.confirmModal h3 {
+  margin: 0 0 12px;
+  font-size: 1.125rem;
+  color: #1a1a2e;
+}
+
+.confirmModal p {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.preserveNote {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.confirmActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.cancelButton {
+  padding: 10px 20px;
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cancelButton:hover {
+  background: #f5f5f5;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.section h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.loadingIndicator {
+  font-size: 0.75rem;
+  color: #666;
+  font-style: italic;
+}
+
+.description {
+  color: #666;
+  font-size: 0.875rem;
+  margin: 0 0 16px;
+}
+
+.statusCard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 24px;
+}
+
+.statusItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statusLabel {
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statusValue {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.emptyList {
+  color: #999;
+  font-size: 0.875rem;
+  padding: 24px;
+  text-align: center;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dateInput {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table th {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.table td {
+  font-size: 0.875rem;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.statusFilled {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.statusPartial {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.statusUnfilled {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.typeBadge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-left: 4px;
+}
+
+.typeAuto {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.typeManual {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+.allocateButton {
+  padding: 6px 12px;
+  background: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.allocateButton:hover {
+  background: #2a2a4e;
+}
+
+.actionsCell {
+  text-align: right;
+}
+
+.allocatedList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.allocatedStaff {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.875rem;
+}

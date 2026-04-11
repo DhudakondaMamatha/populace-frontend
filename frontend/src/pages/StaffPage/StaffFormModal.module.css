@@ -1,0 +1,274 @@
+/* Staff Form Modal */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.error {
+  padding: 12px;
+  background-color: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-sm);
+  color: #DC2626;
+  font-size: var(--font-size-sm);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.required {
+  color: #DC2626;
+}
+
+.input,
+.select {
+  padding: 10px 12px;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  transition: border-color 0.15s ease;
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.25);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.select {
+  cursor: pointer;
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  background-color: var(--color-bg-muted, #F9FAFB);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-md);
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: var(--color-bg-surface);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.checkboxLabel:hover {
+  background-color: #F3F4F6;
+  border-color: #D1D5DB;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-primary, #3B82F6);
+}
+
+.emptyMessage {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+}
+
+/* Role Assignment with Competence */
+.roleAssignmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: var(--color-bg-muted, #F9FAFB);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-md);
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.roleAssignmentRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  background-color: var(--color-bg-surface);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-sm);
+}
+
+.roleAssignmentRow .checkboxLabel {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+.competenceSelect {
+  padding: 4px 8px;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-xs, 12px);
+  border: 1px solid #D1D5DB;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  min-width: 110px;
+}
+
+.competenceSelect:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px rgba(147, 197, 253, 0.25);
+}
+
+.primaryCheckbox {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs, 12px);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+/* Sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--color-bg-muted, #F9FAFB);
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-md);
+}
+
+.sectionTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 4px 0;
+}
+
+.subSectionTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin: 16px 0 4px 0;
+  padding-top: 12px;
+  border-top: 1px solid #E5E7EB;
+}
+
+/* Collapsible Sections */
+.collapsibleSection {
+  border: 1px solid #E5E7EB;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.sectionToggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px;
+  background-color: var(--color-bg-muted, #F9FAFB);
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: background-color 0.15s ease;
+}
+
+.sectionToggle:hover {
+  background-color: #F3F4F6;
+}
+
+.toggleIcon {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.sectionContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--color-bg-surface);
+  border-top: 1px solid #E5E7EB;
+}
+
+/* Field Errors */
+.inputError {
+  border-color: #DC2626 !important;
+}
+
+.fieldError {
+  font-size: var(--font-size-xs, 12px);
+  color: #DC2626;
+}
+
+/* Helper Text */
+.helperText {
+  font-size: var(--font-size-xs, 12px);
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+/* Edit Mode Note */
+.editModeNote {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  font-style: italic;
+  padding: 12px;
+  background-color: var(--color-bg-muted, #F9FAFB);
+  border-radius: var(--radius-md);
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+  margin-top: 8px;
+}

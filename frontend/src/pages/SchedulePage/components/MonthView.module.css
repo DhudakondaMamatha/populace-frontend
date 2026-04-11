@@ -1,0 +1,100 @@
+/* Month View - Full month with horizontal scroll */
+/* Staff column fixed, days scrollable */
+
+.monthHeader {
+  display: flex;
+  background-color: var(--color-bg-secondary, #F9FAFB);
+  border-bottom: 1px solid var(--color-border-light, #E5E7EB);
+  min-height: var(--schedule-header-height, 48px);
+}
+
+.monthRow {
+  display: flex;
+  border-bottom: 1px solid var(--color-border-light, #E5E7EB);
+  min-height: var(--schedule-row-min-height, 80px);
+  background-color: var(--color-bg-surface);
+}
+
+.monthRow:last-child {
+  border-bottom: none;
+}
+
+.monthRow:hover {
+  background-color: var(--color-bg-hover, #FAFBFC);
+}
+
+/* Fixed staff column */
+.staffColumnFixed {
+  width: var(--schedule-staff-column-width, 240px);
+  min-width: var(--schedule-staff-column-width, 240px);
+  max-width: var(--schedule-staff-column-width, 240px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px 16px;
+  background-color: var(--color-bg-secondary, #F8FAFC);
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  position: sticky;
+  left: 0;
+  z-index: 2;
+}
+
+/* Scrollable days container */
+.daysContainer {
+  display: flex;
+  flex-shrink: 0;
+}
+
+/* Day header cell */
+.dayHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  background-color: var(--color-bg-secondary, #FAFBFC);
+  flex-shrink: 0;
+}
+
+.dayHeader:last-child {
+  border-right: none;
+}
+
+.dayHeader.weekend {
+  background-color: var(--color-bg-tertiary, #F3F4F6);
+}
+
+.dayName {
+  font-family: var(--font-family-primary);
+  font-weight: 600;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.dayNumber {
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  margin-top: 2px;
+}
+
+/* Day cell in body */
+.dayCell {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  border-right: 1px solid var(--color-border-light, #E5E7EB);
+  min-height: var(--schedule-row-min-height, 80px);
+  flex-shrink: 0;
+}
+
+.dayCell:last-child {
+  border-right: none;
+}
+
+.dayCell.weekend {
+  background-color: var(--color-bg-tertiary, #FAFAFA);
+}

@@ -1,0 +1,99 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.loading {
+  color: #666;
+  font-size: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 48px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #1a1a2e;
+  margin: 0;
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+  text-align: center;
+  margin: 8px 0 24px;
+}
+
+.progress {
+  text-align: center;
+  color: #666;
+  font-size: 0.875rem;
+  margin-bottom: 24px;
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.stages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stage {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  gap: 12px;
+}
+
+.stageIcon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.stageContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.stageName {
+  font-weight: 500;
+  color: #333;
+}
+
+.stageMessage {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 2px;
+}
+
+.stageLink {
+  color: #4a9fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.stageLink:hover {
+  text-decoration: underline;
+}
